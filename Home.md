@@ -1,4 +1,4 @@
-This is a wiki for testing *wikis*
+This is a wiki for _testing_ wikis
 
 It seems to **use** normal _markdown_
 
